@@ -8,7 +8,7 @@
 # Hi, I'm Hassan Abdullah  
 **Student & Developer | App & Web Development Enthusiast | Building Digital Solutions**  
 
-Email Me ✉️ **your.email@example.com** For Collaboration/Project or Anything Else.                 
+Email Me ✉️ **hassannabdullaho@gmail.com** For Collaboration/Project or Anything Else.                 
 
 <img src="https://komarev.com/ghpvc/?username=YOUR_GITHUB_USERNAME&style=flat&color=yellow" alt="Profile views" />
 
